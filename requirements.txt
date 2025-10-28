@@ -1,0 +1,4 @@
+pyspark==3.5.1
+mlflow==2.14.0
+pandas
+requests

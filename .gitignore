@@ -1,0 +1,11 @@
+# Ignore MLflow runs (root and any subdirs)
+mlruns/
+**/mlruns/
+
+# Ignore app-specific folders
+/app/spark-warehouse/
+/app/mlruns/
+/app/.ipynb_checkpoints/
+
+# Ignore notebook checkpoints anywhere
+**/.ipynb_checkpoints/
